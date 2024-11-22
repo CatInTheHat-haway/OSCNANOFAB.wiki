@@ -1,6 +1,7 @@
 **Prep Sample Slides**
 * Cut microscope slide into 3 pieces
 * Clean slides with acetone and dry with nitrogen air
+
 **oxygen plasma bake in microwave**
 * Put in sample, cover with glass dish
 * White Switch —> vacuum on
@@ -11,6 +12,7 @@
 * System Vaccuum —> off
 * White switch —> vacuum off
 * Take out sample 
+
 **Use syringe to put HDMS (adhesion) on sample **
 * Solvent 
 * Use under fume hood on hotplate 
@@ -19,6 +21,7 @@
 * Temp —> 18C / 60C ?
 * Lid on + Time —> 5 mins
 * Take out sample —> hot plate and light off, close fume hood door
+
 **Add photo resist with spin coater machine**
 * Clean photoresist bottle with acetone
 * Wipe is dry waste
@@ -29,6 +32,7 @@
 * Spin with machine
 * Run mode —> static program process  
 * Line machine with foil and clean up immediately. Use syringe with needle to get chemicals out of bottle, use filter to add chemical onto sample
+
 **MLA**
 * Prebake 
 * Temp —> 110C 
@@ -55,6 +59,7 @@
 * Post bake
 * Temp—-> 115C
 * Time—> 60 s
+
 **Develop**
 * Fill beaker with AZ300MIF 
 * Base
@@ -63,6 +68,7 @@
 * MF319 Waste bottle 
 * Deposit Aluminum
 * Tape samples to wafer
+
 **Temescal  / electron beam evaporator**
 * User: Pass:
 * Automatic menu
@@ -88,9 +94,11 @@
 * Auto menu —> pump PC
 * Down open 
 * Main —> log off
+
 **Lift off**
 * Sonic bath with acetone
 * Time —> 5 mins
+
 **SEM**
 * Image + characterize roughness 
 * Vent chamber —> "air" (top right)
